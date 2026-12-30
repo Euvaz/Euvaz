@@ -28,7 +28,8 @@ Builds use pinned versions, run offline, and keep decrypted source files in memo
 
 ### [guix-config](https://github.com/Euvaz/guix-config)
 
-My laptop as code, from the bootloader to the desktop, with one-command rollback.
+The GNU Guix configuration that I used to define my laptop as code, from the bootloader to the desktop.
+I now run Artix Linux, configured in [dotfiles](https://github.com/Euvaz/dotfiles).
 
 ## Tools
 
