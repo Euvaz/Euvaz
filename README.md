@@ -26,10 +26,10 @@ My home Kubernetes cluster, defined entirely in Git and built on Talos Linux.
 A containerized pipeline that builds tailored resumes from encrypted content in a public repository.
 Builds use pinned versions, run offline, and keep decrypted source files in memory.
 
-### [guix-config](https://github.com/Euvaz/guix-config)
+### [dotfiles](https://github.com/Euvaz/dotfiles)
 
-The GNU Guix configuration that I used to define my laptop as code, from the bootloader to the desktop.
-I now run Artix Linux, configured in [dotfiles](https://github.com/Euvaz/dotfiles).
+My Artix Linux configuration for Emacs, Foot, Tmux, and Bash, managed with chezmoi.
+It follows [guix-config](https://github.com/Euvaz/guix-config), an archived setup that defined my whole laptop in GNU Guix.
 
 ## Tools
 
